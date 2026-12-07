@@ -583,7 +583,7 @@ DTSTAMP:20261124T203500Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Gewinnspiel: Video-Dreh Auslosung mit Jenny (02. oder 03.01.)
-DESCRIPTION:Auslosung filmen. Tag noch offen: 02. oder 03.01.
+DESCRIPTION:Auslosung filmen. Gewinner + 2 Ersatzlose ziehen (Ersatz nicht ins Reel). Tag noch offen: 02. oder 03.01.
 END:VEVENT
 BEGIN:VEVENT
 UID:jebo-gws-gw@jebo
@@ -591,7 +591,7 @@ DTSTAMP:20261124T203500Z
 DTSTART;TZID=Europe/Berlin:20270106T183000
 DTEND;TZID=Europe/Berlin:20270106T190000
 SUMMARY:Gewinnspiel: Bekanntgabe Gewinner (Video)
-DESCRIPTION:Video zur Auslosung online. Gewinner per Direktnachricht von @jebotravel anschreiben.
+DESCRIPTION:Reel selbst posten (nur Instagram). Gewinner per Direktnachricht von @jebotravel anschreiben. Reel in Story teilen + Highlight.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Gewinnspiel: Bekanntgabe Gewinner (Video)
@@ -604,11 +604,29 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:jebo-gws-erinnerung@jebo
+DTSTAMP:20261207T140000Z
+DTSTART;TZID=Europe/Berlin:20270111T100000
+DTEND;TZID=Europe/Berlin:20270111T101500
+SUMMARY:Gewinnspiel: Erinnerungs-DM an Gewinner
+DESCRIPTION:Nur falls der Gewinner noch nicht geantwortet hat. Frist Mi 13.01.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gewinnspiel: Erinnerungs-DM an Gewinner
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gewinnspiel: Erinnerungs-DM an Gewinner
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:jebo-gws-frist@jebo
 DTSTAMP:20261124T203500Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Gewinnspiel: Frist Gewinner-Antwort
-DESCRIPTION:Kommt bis heute keine Antwort, neu auslosen.
+DESCRIPTION:Kommt bis heute keine Antwort, Ersatzgewinner 1 anschreiben (gleiche Frist, 7 Tage).
 END:VEVENT
 END:VCALENDAR
